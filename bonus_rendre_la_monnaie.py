@@ -25,11 +25,3 @@ print(f"Pièces de 5 : {Pièces_de_5}")
 print(f"Pièces de 2 : {Pièces_de_2}")
 print(f"Pièces de 1 : {Pièces_de_1}")
 
-#mkdir Challenge_python
-#cd Challenge_python
-#git init
-#code README.md          # écris une ligne de présentation, enregistre
-#git status
-#git add README.md
-#git commit -m "Ajoute le README"
-#git log --oneline
