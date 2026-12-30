@@ -7,8 +7,16 @@ else :
 
 # question 3 
 note = 16
-print(note >= 10 and note >= 14) # 16 donne True
+if note >= 10 :
+    print('admis')
+elif note >= 14 :
+    print('très bien')   # 16 donne admis
 
 # question 4
 La_note = int(input("entrer la note : "))
-#if note 
+if La_note == 0 :
+    print('null')
+elif 0 < La_note <= 20 :
+    print('note')
+elif La_note < 0 or La_note > 20 :
+    print('pas de  note')
